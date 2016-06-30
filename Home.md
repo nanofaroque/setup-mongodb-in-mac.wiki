@@ -31,3 +31,7 @@ install mongodb:
 
   WOW it works like charm....
 
+
+To start mongodb server:
+ brew services start mongodb 
+
